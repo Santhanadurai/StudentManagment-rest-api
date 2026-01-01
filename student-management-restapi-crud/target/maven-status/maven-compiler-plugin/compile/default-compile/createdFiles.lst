@@ -1,0 +1,5 @@
+Controller\StudentController.class
+Model\Student.class
+com\springbootstartapi\student_management_restapi_crud\App.class
+Respository\StudentRepository.class
+Service\StudentService.class
